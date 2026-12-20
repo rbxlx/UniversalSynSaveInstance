@@ -1,4 +1,4 @@
-local Params = {
+flocal Params = {
     RepoURL = "https://raw.githubusercontent.com/luau/UniversalSynSaveInstance/main/",
     BackupURL = "https://codeberg.org/phoriah/UniversalSynSaveInstance/raw/branch/main/",
     USSI = "saveinstance",
